@@ -1,0 +1,261 @@
+(venv) jaime07ag@MacBook-Pro-de-Jaime Spectrum_Sensing_NAS % source venv/bin/activate && python run_nas.py pipeline
+🚀 Neural Architecture Search for Spectrum Sensing
+Target: <100K parameters, >98% accuracy, <0.5ms latency
+============================================================
+🔄 Running complete NAS pipeline...
+🚀 Running full NAS search (100 trials)...
+/Users/jaime07ag/Library/Mobile Documents/com~apple~CloudDocs/Downloads/Elva/Spectrum_Sensing_NAS/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+🚀 Starting Neural Architecture Search for Spectrum Sensing
+======================================================================
+🎯 Target Parameters: < 25,000
+🎯 Target Accuracy: > 98.0%
+🎯 Target Latency: < 0.5ms
+🔍 Search Trials: 100
+⚡ Optimization Weights: {'accuracy_weight': 0.7, 'efficiency_weight': 0.2, 'latency_weight': 0.1}
+======================================================================
+[I 2025-10-20 19:57:40,970] A new study created in memory with name: no-name-de20fe5d-d23e-4d08-9e18-8769e1abba98
+  0%|                                                                                                       | 0/100 [00:00<?, ?it/s]
+🔍 Trial 0: Starting architecture search...
+🔄 Loading datasets...
+📊 Loaded 224,000 samples from sdr_wifi_train_full.h5
+📊 Loaded 48,000 samples from sdr_wifi_val_full.h5
+📊 Loaded 48,000 samples from sdr_wifi_test_full.h5
+✅ All datasets loaded successfully!
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 256,804 > 25,000
+[I 2025-10-20 19:58:35,163] Trial 0 pruned.                                                                                         
+  1%|▋                                                                        | 1/100 [00:54<1:29:24, 54.18s/it, 54.18/3600 seconds]
+🔍 Trial 1: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 220,852 > 25,000
+[I 2025-10-20 19:59:28,139] Trial 1 pruned.                                                                                         
+  2%|█▍                                                                      | 2/100 [01:47<1:27:20, 53.47s/it, 107.16/3600 seconds]
+🔍 Trial 2: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 101,444 > 25,000
+[I 2025-10-20 20:00:23,054] Trial 2 pruned.                                                                                         
+  3%|██▏                                                                     | 3/100 [02:42<1:27:30, 54.13s/it, 162.08/3600 seconds]
+🔍 Trial 3: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 290,964 > 25,000
+[I 2025-10-20 20:01:15,882] Trial 3 pruned.                                                                                         
+  4%|██▉                                                                     | 4/100 [03:34<1:25:47, 53.62s/it, 214.90/3600 seconds]
+🔍 Trial 4: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 54,388 > 25,000
+[I 2025-10-20 20:02:08,582] Trial 4 pruned.                                                                                         
+  5%|███▌                                                                    | 5/100 [04:27<1:24:22, 53.29s/it, 267.60/3600 seconds]
+🔍 Trial 5: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 245,364 > 25,000
+[I 2025-10-20 20:03:01,307] Trial 5 pruned.                                                                                         
+  6%|████▎                                                                   | 6/100 [05:20<1:23:11, 53.10s/it, 320.33/3600 seconds]
+🔍 Trial 6: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 297,156 > 25,000
+[I 2025-10-20 20:03:53,960] Trial 6 pruned.                                                                                         
+  7%|█████                                                                   | 7/100 [06:12<1:22:04, 52.95s/it, 372.98/3600 seconds]
+🔍 Trial 7: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 156,692 > 25,000
+[I 2025-10-20 20:04:47,747] Trial 7 pruned.                                                                                         
+  8%|█████▊                                                                  | 8/100 [07:06<1:21:35, 53.22s/it, 426.77/3600 seconds]
+🔍 Trial 8: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 93,412 > 25,000
+[I 2025-10-20 20:05:39,887] Trial 8 pruned.                                                                                         
+  9%|██████▍                                                                 | 9/100 [07:58<1:20:12, 52.88s/it, 478.91/3600 seconds]
+🔍 Trial 9: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 82,500 > 25,000
+[I 2025-10-20 20:06:30,508] Trial 9 pruned.                                                                                         
+ 10%|███████                                                                | 10/100 [08:49<1:18:16, 52.18s/it, 529.53/3600 seconds]
+🔍 Trial 10: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 307,188 > 25,000
+[I 2025-10-20 20:07:20,902] Trial 10 pruned.                                                                                        
+ 11%|███████▊                                                               | 11/100 [09:39<1:16:35, 51.64s/it, 579.92/3600 seconds]
+🔍 Trial 11: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+❌ Too many parameters: 271,124 > 25,000
+[I 2025-10-20 20:08:11,694] Trial 11 pruned.                                                                                        
+ 12%|████████▌                                                              | 12/100 [10:30<1:15:21, 51.38s/it, 630.71/3600 seconds]
+🔍 Trial 12: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+✅ Architecture valid: 13,412 params, 0.05MB
+🚀 Training model...
+WARNING:absl:At this time, the v2.11+ optimizer `tf.keras.optimizers.Adam` runs slowly on M1/M2 Macs, please use the legacy Keras optimizer instead, located at `tf.keras.optimizers.legacy.Adam`.
+WARNING:absl:There is a known slowdown when using v2.11+ Keras optimizers on M1/M2 Macs. Falling back to the legacy Keras optimizer, i.e., `tf.keras.optimizers.legacy.Adam`.
+📊 Evaluating model...
+⏱️  Measuring inference time...
+📈 Results for Trial 12:
+   Exact Match Accuracy: 0.986
+   Average F1-Score: 0.996
+   Parameters: 13,412
+   Model Size: 0.05MB
+   Inference Time: 14.56ms
+   Combined Score: 0.783
+[I 2025-10-20 20:24:32,518] Trial 12 finished with value: 0.7830498333333333 and parameters: {'num_conv_layers': 2, 'num_dense_layers': 1, 'conv_filters_0': 32, 'conv_kernel_0': 7, 'conv_activation_0': 'relu', 'use_bn_0': True, 'conv_dropout_0': 0.4, 'conv_filters_1': 32, 'conv_kernel_1': 9, 'conv_activation_1': 'swish', 'use_bn_1': False, 'conv_dropout_1': 0.3, 'pool_type_1': 'max', 'global_pool': 'adaptive', 'dense_units_0': 96, 'dense_activation_0': 'swish', 'dense_dropout_0': 0.5}. Best is trial 12 with value: 0.7830498333333333.
+Best trial: 12. Best value: 0.78305:  13%|████▏                           | 13/100 [26:51<8:02:45, 332.94s/it, 1611.54/3600 seconds]
+🔍 Trial 13: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+✅ Architecture valid: 10,916 params, 0.04MB
+🚀 Training model...
+WARNING:absl:At this time, the v2.11+ optimizer `tf.keras.optimizers.Adam` runs slowly on M1/M2 Macs, please use the legacy Keras optimizer instead, located at `tf.keras.optimizers.legacy.Adam`.
+WARNING:absl:There is a known slowdown when using v2.11+ Keras optimizers on M1/M2 Macs. Falling back to the legacy Keras optimizer, i.e., `tf.keras.optimizers.legacy.Adam`.
+📊 Evaluating model...
+⏱️  Measuring inference time...
+📈 Results for Trial 13:
+   Exact Match Accuracy: 0.957
+   Average F1-Score: 0.990
+   Parameters: 10,916
+   Model Size: 0.04MB
+   Inference Time: 17.08ms
+   Combined Score: 0.783
+[I 2025-10-20 20:40:10,268] Trial 13 finished with value: 0.7826740833333333 and parameters: {'num_conv_layers': 2, 'num_dense_layers': 1, 'conv_filters_0': 32, 'conv_kernel_0': 5, 'conv_activation_0': 'relu', 'use_bn_0': True, 'conv_dropout_0': 0.1, 'conv_filters_1': 32, 'conv_kernel_1': 9, 'conv_activation_1': 'swish', 'use_bn_1': False, 'conv_dropout_1': 0.3, 'pool_type_1': 'adaptive_avg', 'global_pool': 'max', 'dense_units_0': 32, 'dense_activation_0': 'leaky_relu', 'dense_dropout_0': 0.5}. Best is trial 12 with value: 0.7830498333333333.
+Best trial: 12. Best value: 0.78305:  14%|████▎                          | 14/100 [42:29<12:19:03, 515.63s/it, 2549.29/3600 seconds]
+🔍 Trial 14: Starting architecture search...
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+✅ Architecture valid: 10,916 params, 0.04MB
+🚀 Training model...
+WARNING:absl:At this time, the v2.11+ optimizer `tf.keras.optimizers.Adam` runs slowly on M1/M2 Macs, please use the legacy Keras optimizer instead, located at `tf.keras.optimizers.legacy.Adam`.
+WARNING:absl:There is a known slowdown when using v2.11+ Keras optimizers on M1/M2 Macs. Falling back to the legacy Keras optimizer, i.e., `tf.keras.optimizers.legacy.Adam`.
+📊 Evaluating model...
+⏱️  Measuring inference time...
+📈 Results for Trial 14:
+   Exact Match Accuracy: 0.735
+   Average F1-Score: 0.958
+   Parameters: 10,916
+   Model Size: 0.04MB
+   Inference Time: 14.59ms
+   Combined Score: 0.627
+[I 2025-10-20 21:01:26,409] Trial 14 finished with value: 0.6269094999999999 and parameters: {'num_conv_layers': 2, 'num_dense_layers': 1, 'conv_filters_0': 32, 'conv_kernel_0': 5, 'conv_activation_0': 'relu', 'use_bn_0': True, 'conv_dropout_0': 0.5, 'conv_filters_1': 32, 'conv_kernel_1': 9, 'conv_activation_1': 'swish', 'use_bn_1': False, 'conv_dropout_1': 0.3, 'pool_type_1': 'max', 'global_pool': 'adaptive', 'dense_units_0': 32, 'dense_activation_0': 'relu', 'dense_dropout_0': 0.5}. Best is trial 12 with value: 0.7830498333333333.
+Best trial: 12. Best value: 0.78305:  15%|████▌                         | 15/100 [1:03:45<6:01:17, 255.03s/it, 3825.43/3600 seconds]
+
+🎉 NAS Search completed!
+⏱️  Total time: 1.06 hours
+🔍 Completed trials: 15
+
+📊 Analyzing NAS search results...
+
+🏆 Best Architecture Found:
+   Combined Score: 0.783
+   Exact Match Accuracy: 0.986
+   Parameters: 13,412
+   Model Size: 0.05MB
+   Inference Time: 14.56ms
+
+🏗️  Best Architecture:
+   Conv Layers: 2
+   Dense Layers: 1
+   Global Pooling: adaptive
+
+📈 Performance Distribution:
+   Accuracy - Min: 0.735, Max: 0.986, Mean: 0.893
+   Parameters - Min: 10,916, Max: 13,412, Mean: 11,748
+
+📊 Analyzing NAS search results...
+
+🏆 Best Architecture Found:
+   Combined Score: 0.783
+   Exact Match Accuracy: 0.986
+   Parameters: 13,412
+   Model Size: 0.05MB
+   Inference Time: 14.56ms
+
+🏗️  Best Architecture:
+   Conv Layers: 2
+   Dense Layers: 1
+   Global Pooling: adaptive
+
+📈 Performance Distribution:
+   Accuracy - Min: 0.735, Max: 0.986, Mean: 0.893
+   Parameters - Min: 10,916, Max: 13,412, Mean: 11,748
+💾 NAS results saved to results/nas_search_results.json
+💾 NAS study saved to results/nas_search_results_study.pkl
+💾 NAS results saved to results/nas_search_results.json
+
+🎉 Full NAS search completed!
+Duration: 1.06 hours
+Best score: 0.783
+Best accuracy: 0.9862083333333334
+Best parameters: 13,412
+
+🏆 Training best NAS architecture for final evaluation...
+🔄 Loading datasets...
+📊 Loaded 224,000 samples from sdr_wifi_train_full.h5
+📊 Loaded 48,000 samples from sdr_wifi_val_full.h5
+📊 Loaded 48,000 samples from sdr_wifi_test_full.h5
+✅ All datasets loaded successfully!
+🔧 Applying data augmentation (factor: 2x)...
+✅ Data augmentation completed: 224,000 → 448,000 samples
+✅ Built best architecture: 13,412 parameters
+🚀 Training for 100 epochs...
+WARNING:absl:At this time, the v2.11+ optimizer `tf.keras.optimizers.Adam` runs slowly on M1/M2 Macs, please use the legacy Keras optimizer instead, located at `tf.keras.optimizers.legacy.Adam`.
+WARNING:absl:There is a known slowdown when using v2.11+ Keras optimizers on M1/M2 Macs. Falling back to the legacy Keras optimizer, i.e., `tf.keras.optimizers.legacy.Adam`.
+
+Epoch 19: ReduceLROnPlateau reducing learning rate to 0.0005000000237487257.
+Restoring model weights from the end of the best epoch: 12.
+Epoch 20: early stopping
+📊 Final evaluation...
+
+🎉 Final Model Results:
+   Exact Match Accuracy: 0.984
+   Average F1-Score: 0.995
+   Average AUC: 0.999
+   Parameters: 13,412
+   Model Size: 0.05MB
+💾 Final model saved to /Users/jaime07ag/Library/Mobile Documents/com~apple~CloudDocs/Downloads/Elva/Spectrum_Sensing_NAS/config/../models/nas_final_model.h5
+📊 Running NAS evaluation...
+📊 Neural Architecture Search Evaluation
+==================================================
+✅ Loaded best NAS model from /Users/jaime07ag/Library/Mobile Documents/com~apple~CloudDocs/Downloads/Elva/Spectrum_Sensing_NAS/config/../models/nas_final_model.h5
+✅ Loaded NAS results from /Users/jaime07ag/Library/Mobile Documents/com~apple~CloudDocs/Downloads/Elva/Spectrum_Sensing_NAS/config/../results/nas_search_results.json
+📊 Running comprehensive NAS model evaluation...
+🔄 Loading datasets...
+📊 Loaded 224,000 samples from sdr_wifi_train_full.h5
+📊 Loaded 48,000 samples from sdr_wifi_val_full.h5
+📊 Loaded 48,000 samples from sdr_wifi_test_full.h5
+✅ All datasets loaded successfully!
+🔮 Generating predictions...
+1500/1500 [==============================] - 1s 926us/step
+📈 Calculating global metrics...
+📊 Analyzing per-channel performance...
+📊 Creating visualization plots...
+✅ Plots saved to /Users/jaime07ag/Library/Mobile Documents/com~apple~CloudDocs/Downloads/Elva/Spectrum_Sensing_NAS/config/../results
+📊 Creating comparison plot with baseline CNN...
+✅ Comparison plot saved to /Users/jaime07ag/Library/Mobile Documents/com~apple~CloudDocs/Downloads/Elva/Spectrum_Sensing_NAS/config/../results
+📝 Generating comprehensive NAS evaluation report...
+📝 NAS report saved to /Users/jaime07ag/Library/Mobile Documents/com~apple~CloudDocs/Downloads/Elva/Spectrum_Sensing_NAS/config/../results/nas_evaluation_report.md
+💾 NAS results saved to /Users/jaime07ag/Library/Mobile Documents/com~apple~CloudDocs/Downloads/Elva/Spectrum_Sensing_NAS/config/../results/nas_comprehensive_evaluation.json
+
+🎉 NAS evaluation completed successfully!
+📁 Results saved in:
+   - /Users/jaime07ag/Library/Mobile Documents/com~apple~CloudDocs/Downloads/Elva/Spectrum_Sensing_NAS/config/../results/nas_evaluation_report.md
+   - /Users/jaime07ag/Library/Mobile Documents/com~apple~CloudDocs/Downloads/Elva/Spectrum_Sensing_NAS/config/../results/nas_comprehensive_evaluation.json
+   - /Users/jaime07ag/Library/Mobile Documents/com~apple~CloudDocs/Downloads/Elva/Spectrum_Sensing_NAS/config/../results/*.png
+
+🎉 Evaluation completed!
+Check results/ directory for detailed reports and visualizations
+
+🎉 Complete pipeline finished!
+All results saved in results/ directory
+
+✅ Command completed successfully!
+(venv) jaime07ag@MacBook-Pro-de-Jaime Spectrum_Sensing_NAS % 

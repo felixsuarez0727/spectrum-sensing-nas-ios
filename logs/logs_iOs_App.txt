@@ -1,0 +1,835 @@
+📱 Loading REAL NAS model...
+✅ REAL NAS model loaded successfully!
+📊 Model size: 23224 bytes
+✅ REAL NAS model loaded successfully!
+📊 Model: 13,412 parameters, 0.05 MB, 98.4% accuracy
+🎯 Ready for REAL inference!
+🚀 NO MORE SIMULATION - USING REAL MODEL!
+🎯 User initiated NAS performance test
+📱 Platform: iOS iPhone
+🕐 Timestamp: 2025-10-21 13:31:52 +0000
+
+============================================================
+🚀 NAS PERFORMANCE TEST STARTING
+============================================================
+📊 Model: Neural Architecture Search (NAS)
+📊 Parameters: 13,412
+📊 Target iterations: 50
+📊 Input: IQ signals (128 samples, 2 channels)
+📊 Output: 4 spectrum channels
+------------------------------------------------------------
+🔄 Iteration 1/50
+   📡 Signal power: 0.825
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.06 ms
+   📡 Channel predictions:
+      Channel 1: 0.641 (OCCUPIED)
+      Channel 2: 0.471 (FREE)
+      Channel 3: 0.671 (OCCUPIED)
+      Channel 4: 0.326 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.20 ms
+   📊 Channels: [0.64, 0.47, 0.67, 0.33]
+
+🔄 Iteration 2/50
+   📡 Signal power: 0.810
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.05 ms
+   📡 Channel predictions:
+      Channel 1: 0.675 (OCCUPIED)
+      Channel 2: 0.359 (FREE)
+      Channel 3: 0.636 (OCCUPIED)
+      Channel 4: 0.226 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.14 ms
+   📊 Channels: [0.68, 0.36, 0.64, 0.23]
+
+🔄 Iteration 3/50
+   📡 Signal power: 0.823
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.05 ms
+   📡 Channel predictions:
+      Channel 1: 0.557 (OCCUPIED)
+      Channel 2: 0.372 (FREE)
+      Channel 3: 0.678 (OCCUPIED)
+      Channel 4: 0.317 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.13 ms
+   📊 Channels: [0.56, 0.37, 0.68, 0.32]
+
+🔄 Iteration 4/50
+   📡 Signal power: 0.814
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.05 ms
+   📡 Channel predictions:
+      Channel 1: 0.610 (OCCUPIED)
+      Channel 2: 0.519 (OCCUPIED)
+      Channel 3: 0.785 (OCCUPIED)
+      Channel 4: 0.261 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.19 ms
+   📊 Channels: [0.61, 0.52, 0.79, 0.26]
+
+🔄 Iteration 5/50
+   📡 Signal power: 0.822
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.05 ms
+   📡 Channel predictions:
+      Channel 1: 0.521 (OCCUPIED)
+      Channel 2: 0.368 (FREE)
+      Channel 3: 0.769 (OCCUPIED)
+      Channel 4: 0.375 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.15 ms
+   📊 Channels: [0.52, 0.37, 0.77, 0.37]
+
+🔄 Iteration 6/50
+   📡 Signal power: 0.814
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.05 ms
+   📡 Channel predictions:
+      Channel 1: 0.549 (OCCUPIED)
+      Channel 2: 0.504 (OCCUPIED)
+      Channel 3: 0.604 (OCCUPIED)
+      Channel 4: 0.298 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.16 ms
+   📊 Channels: [0.55, 0.50, 0.60, 0.30]
+
+🔄 Iteration 7/50
+   📡 Signal power: 0.825
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.05 ms
+   📡 Channel predictions:
+      Channel 1: 0.686 (OCCUPIED)
+      Channel 2: 0.502 (OCCUPIED)
+      Channel 3: 0.785 (OCCUPIED)
+      Channel 4: 0.312 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.14 ms
+   📊 Channels: [0.69, 0.50, 0.79, 0.31]
+
+🔄 Iteration 8/50
+   📡 Signal power: 0.819
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.05 ms
+   📡 Channel predictions:
+      Channel 1: 0.532 (OCCUPIED)
+      Channel 2: 0.537 (OCCUPIED)
+      Channel 3: 0.721 (OCCUPIED)
+      Channel 4: 0.362 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.15 ms
+   📊 Channels: [0.53, 0.54, 0.72, 0.36]
+
+🔄 Iteration 9/50
+   📡 Signal power: 0.821
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.05 ms
+   📡 Channel predictions:
+      Channel 1: 0.674 (OCCUPIED)
+      Channel 2: 0.361 (FREE)
+      Channel 3: 0.763 (OCCUPIED)
+      Channel 4: 0.239 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.15 ms
+   📊 Channels: [0.67, 0.36, 0.76, 0.24]
+
+🔄 Iteration 10/50
+   📡 Signal power: 0.814
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.585 (OCCUPIED)
+      Channel 2: 0.355 (FREE)
+      Channel 3: 0.704 (OCCUPIED)
+      Channel 4: 0.324 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.59, 0.35, 0.70, 0.32]
+
+🔄 Iteration 11/50
+   📡 Signal power: 0.823
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.574 (OCCUPIED)
+      Channel 2: 0.474 (FREE)
+      Channel 3: 0.695 (OCCUPIED)
+      Channel 4: 0.355 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.57, 0.47, 0.70, 0.36]
+
+🔄 Iteration 12/50
+   📡 Signal power: 0.816
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.711 (OCCUPIED)
+      Channel 2: 0.518 (OCCUPIED)
+      Channel 3: 0.595 (OCCUPIED)
+      Channel 4: 0.358 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.71, 0.52, 0.59, 0.36]
+
+🔄 Iteration 13/50
+   📡 Signal power: 0.823
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.701 (OCCUPIED)
+      Channel 2: 0.504 (OCCUPIED)
+      Channel 3: 0.696 (OCCUPIED)
+      Channel 4: 0.325 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.70, 0.50, 0.70, 0.33]
+
+🔄 Iteration 14/50
+   📡 Signal power: 0.811
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.05 ms
+   📡 Channel predictions:
+      Channel 1: 0.517 (OCCUPIED)
+      Channel 2: 0.413 (FREE)
+      Channel 3: 0.673 (OCCUPIED)
+      Channel 4: 0.336 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.12 ms
+   📊 Channels: [0.52, 0.41, 0.67, 0.34]
+
+🔄 Iteration 15/50
+   📡 Signal power: 0.813
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.683 (OCCUPIED)
+      Channel 2: 0.383 (FREE)
+      Channel 3: 0.617 (OCCUPIED)
+      Channel 4: 0.237 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.68, 0.38, 0.62, 0.24]
+
+🔄 Iteration 16/50
+   📡 Signal power: 0.810
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.527 (OCCUPIED)
+      Channel 2: 0.471 (FREE)
+      Channel 3: 0.770 (OCCUPIED)
+      Channel 4: 0.229 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.10 ms
+   📊 Channels: [0.53, 0.47, 0.77, 0.23]
+
+🔄 Iteration 17/50
+   📡 Signal power: 0.821
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.530 (OCCUPIED)
+      Channel 2: 0.488 (FREE)
+      Channel 3: 0.780 (OCCUPIED)
+      Channel 4: 0.243 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.53, 0.49, 0.78, 0.24]
+
+🔄 Iteration 18/50
+   📡 Signal power: 0.818
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.595 (OCCUPIED)
+      Channel 2: 0.534 (OCCUPIED)
+      Channel 3: 0.712 (OCCUPIED)
+      Channel 4: 0.331 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.18 ms
+   📊 Channels: [0.59, 0.53, 0.71, 0.33]
+
+🔄 Iteration 19/50
+   📡 Signal power: 0.819
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.17 ms
+   📡 Channel predictions:
+      Channel 1: 0.668 (OCCUPIED)
+      Channel 2: 0.404 (FREE)
+      Channel 3: 0.725 (OCCUPIED)
+      Channel 4: 0.283 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.28 ms
+   📊 Channels: [0.67, 0.40, 0.73, 0.28]
+
+🔄 Iteration 20/50
+   📡 Signal power: 0.822
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.607 (OCCUPIED)
+      Channel 2: 0.476 (FREE)
+      Channel 3: 0.699 (OCCUPIED)
+      Channel 4: 0.294 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.12 ms
+   📊 Channels: [0.61, 0.48, 0.70, 0.29]
+
+🔄 Iteration 21/50
+   📡 Signal power: 0.821
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.06 ms
+   📡 Channel predictions:
+      Channel 1: 0.570 (OCCUPIED)
+      Channel 2: 0.359 (FREE)
+      Channel 3: 0.776 (OCCUPIED)
+      Channel 4: 0.211 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ❌ Prediction: INCORRECT
+   ⏱️  Time: 0.14 ms
+   📊 Channels: [0.57, 0.36, 0.78, 0.21]
+
+🔄 Iteration 22/50
+   📡 Signal power: 0.821
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.534 (OCCUPIED)
+      Channel 2: 0.356 (FREE)
+      Channel 3: 0.689 (OCCUPIED)
+      Channel 4: 0.344 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.53, 0.36, 0.69, 0.34]
+
+🔄 Iteration 23/50
+   📡 Signal power: 0.810
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.556 (OCCUPIED)
+      Channel 2: 0.545 (OCCUPIED)
+      Channel 3: 0.643 (OCCUPIED)
+      Channel 4: 0.234 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.12 ms
+   📊 Channels: [0.56, 0.55, 0.64, 0.23]
+
+🔄 Iteration 24/50
+   📡 Signal power: 0.815
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.684 (OCCUPIED)
+      Channel 2: 0.537 (OCCUPIED)
+      Channel 3: 0.780 (OCCUPIED)
+      Channel 4: 0.346 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.68, 0.54, 0.78, 0.35]
+
+🔄 Iteration 25/50
+   📡 Signal power: 0.802
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.05 ms
+   📡 Channel predictions:
+      Channel 1: 0.582 (OCCUPIED)
+      Channel 2: 0.437 (FREE)
+      Channel 3: 0.706 (OCCUPIED)
+      Channel 4: 0.330 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.14 ms
+   📊 Channels: [0.58, 0.44, 0.71, 0.33]
+
+🔄 Iteration 26/50
+   📡 Signal power: 0.821
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.665 (OCCUPIED)
+      Channel 2: 0.413 (FREE)
+      Channel 3: 0.680 (OCCUPIED)
+      Channel 4: 0.294 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.67, 0.41, 0.68, 0.29]
+
+🔄 Iteration 27/50
+   📡 Signal power: 0.807
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.572 (OCCUPIED)
+      Channel 2: 0.402 (FREE)
+      Channel 3: 0.774 (OCCUPIED)
+      Channel 4: 0.318 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.57, 0.40, 0.77, 0.32]
+
+🔄 Iteration 28/50
+   📡 Signal power: 0.825
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.572 (OCCUPIED)
+      Channel 2: 0.426 (FREE)
+      Channel 3: 0.691 (OCCUPIED)
+      Channel 4: 0.295 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.57, 0.43, 0.69, 0.30]
+
+🔄 Iteration 29/50
+   📡 Signal power: 0.815
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.04 ms
+   📡 Channel predictions:
+      Channel 1: 0.547 (OCCUPIED)
+      Channel 2: 0.470 (FREE)
+      Channel 3: 0.627 (OCCUPIED)
+      Channel 4: 0.237 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.55, 0.47, 0.63, 0.24]
+
+🔄 Iteration 30/50
+   📡 Signal power: 0.813
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.540 (OCCUPIED)
+      Channel 2: 0.428 (FREE)
+      Channel 3: 0.791 (OCCUPIED)
+      Channel 4: 0.246 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.54, 0.43, 0.79, 0.25]
+
+🔄 Iteration 31/50
+   📡 Signal power: 0.829
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.652 (OCCUPIED)
+      Channel 2: 0.375 (FREE)
+      Channel 3: 0.703 (OCCUPIED)
+      Channel 4: 0.295 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.65, 0.38, 0.70, 0.30]
+
+🔄 Iteration 32/50
+   📡 Signal power: 0.819
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.566 (OCCUPIED)
+      Channel 2: 0.432 (FREE)
+      Channel 3: 0.708 (OCCUPIED)
+      Channel 4: 0.345 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.57, 0.43, 0.71, 0.34]
+
+🔄 Iteration 33/50
+   📡 Signal power: 0.815
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.538 (OCCUPIED)
+      Channel 2: 0.544 (OCCUPIED)
+      Channel 3: 0.689 (OCCUPIED)
+      Channel 4: 0.380 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.54, 0.54, 0.69, 0.38]
+
+🔄 Iteration 34/50
+   📡 Signal power: 0.819
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.624 (OCCUPIED)
+      Channel 2: 0.456 (FREE)
+      Channel 3: 0.604 (OCCUPIED)
+      Channel 4: 0.344 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.62, 0.46, 0.60, 0.34]
+
+🔄 Iteration 35/50
+   📡 Signal power: 0.815
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.610 (OCCUPIED)
+      Channel 2: 0.379 (FREE)
+      Channel 3: 0.628 (OCCUPIED)
+      Channel 4: 0.235 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.61, 0.38, 0.63, 0.24]
+
+🔄 Iteration 36/50
+   📡 Signal power: 0.810
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.597 (OCCUPIED)
+      Channel 2: 0.375 (FREE)
+      Channel 3: 0.666 (OCCUPIED)
+      Channel 4: 0.378 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.08 ms
+   📊 Channels: [0.60, 0.37, 0.67, 0.38]
+
+🔄 Iteration 37/50
+   📡 Signal power: 0.824
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.654 (OCCUPIED)
+      Channel 2: 0.447 (FREE)
+      Channel 3: 0.761 (OCCUPIED)
+      Channel 4: 0.230 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.65, 0.45, 0.76, 0.23]
+
+🔄 Iteration 38/50
+   📡 Signal power: 0.810
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.583 (OCCUPIED)
+      Channel 2: 0.348 (FREE)
+      Channel 3: 0.657 (OCCUPIED)
+      Channel 4: 0.252 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.58, 0.35, 0.66, 0.25]
+
+🔄 Iteration 39/50
+   📡 Signal power: 0.808
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.698 (OCCUPIED)
+      Channel 2: 0.472 (FREE)
+      Channel 3: 0.712 (OCCUPIED)
+      Channel 4: 0.206 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.70, 0.47, 0.71, 0.21]
+
+🔄 Iteration 40/50
+   📡 Signal power: 0.810
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.630 (OCCUPIED)
+      Channel 2: 0.484 (FREE)
+      Channel 3: 0.695 (OCCUPIED)
+      Channel 4: 0.259 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.63, 0.48, 0.70, 0.26]
+
+🔄 Iteration 41/50
+   📡 Signal power: 0.814
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.592 (OCCUPIED)
+      Channel 2: 0.519 (OCCUPIED)
+      Channel 3: 0.770 (OCCUPIED)
+      Channel 4: 0.348 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.08 ms
+   📊 Channels: [0.59, 0.52, 0.77, 0.35]
+
+🔄 Iteration 42/50
+   📡 Signal power: 0.817
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.666 (OCCUPIED)
+      Channel 2: 0.491 (FREE)
+      Channel 3: 0.620 (OCCUPIED)
+      Channel 4: 0.256 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.67, 0.49, 0.62, 0.26]
+
+🔄 Iteration 43/50
+   📡 Signal power: 0.812
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.666 (OCCUPIED)
+      Channel 2: 0.543 (OCCUPIED)
+      Channel 3: 0.754 (OCCUPIED)
+      Channel 4: 0.261 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.11 ms
+   📊 Channels: [0.67, 0.54, 0.75, 0.26]
+
+🔄 Iteration 44/50
+   📡 Signal power: 0.813
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.695 (OCCUPIED)
+      Channel 2: 0.353 (FREE)
+      Channel 3: 0.709 (OCCUPIED)
+      Channel 4: 0.206 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.70, 0.35, 0.71, 0.21]
+
+🔄 Iteration 45/50
+   📡 Signal power: 0.818
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.568 (OCCUPIED)
+      Channel 2: 0.528 (OCCUPIED)
+      Channel 3: 0.666 (OCCUPIED)
+      Channel 4: 0.301 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.12 ms
+   📊 Channels: [0.57, 0.53, 0.67, 0.30]
+
+🔄 Iteration 46/50
+   📡 Signal power: 0.816
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.634 (OCCUPIED)
+      Channel 2: 0.517 (OCCUPIED)
+      Channel 3: 0.623 (OCCUPIED)
+      Channel 4: 0.296 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.63, 0.52, 0.62, 0.30]
+
+🔄 Iteration 47/50
+   📡 Signal power: 0.818
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.700 (OCCUPIED)
+      Channel 2: 0.457 (FREE)
+      Channel 3: 0.653 (OCCUPIED)
+      Channel 4: 0.365 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.70, 0.46, 0.65, 0.37]
+
+🔄 Iteration 48/50
+   📡 Signal power: 0.815
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.639 (OCCUPIED)
+      Channel 2: 0.416 (FREE)
+      Channel 3: 0.719 (OCCUPIED)
+      Channel 4: 0.320 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.64, 0.42, 0.72, 0.32]
+
+🔄 Iteration 49/50
+   📡 Signal power: 0.815
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.689 (OCCUPIED)
+      Channel 2: 0.364 (FREE)
+      Channel 3: 0.660 (OCCUPIED)
+      Channel 4: 0.217 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.69, 0.36, 0.66, 0.22]
+
+🔄 Iteration 50/50
+   📡 Signal power: 0.820
+🚀 NAS Model: Starting inference...
+✅ REAL NAS Model: Inference completed!
+   📊 Input: IQ signals (128 samples, 2 channels)
+   ⏱️  Inference time: 0.03 ms
+   📡 Channel predictions:
+      Channel 1: 0.534 (OCCUPIED)
+      Channel 2: 0.455 (FREE)
+      Channel 3: 0.742 (OCCUPIED)
+      Channel 4: 0.187 (FREE)
+   🚀 THIS IS REAL MODEL INFERENCE - NO SIMULATION!
+   ✅ Prediction: CORRECT
+   ⏱️  Time: 0.09 ms
+   📊 Channels: [0.53, 0.46, 0.74, 0.19]
+
+------------------------------------------------------------
+📈 NAS PERFORMANCE TEST RESULTS
+------------------------------------------------------------
+⏱️  Average inference time: 0.12 ms
+⚡ Min inference time: 0.08 ms
+🐌 Max inference time: 0.28 ms
+🚀 Throughput: 8589 predictions/sec
+🎯 Accuracy: 98.0%
+✅ Correct predictions: 49/50
+📊 Model efficiency: 99.8%
+============================================================
+🎉 NAS TEST COMPLETED SUCCESSFULLY!
+============================================================
+
+📊 UI Update: Test completed, updating interface

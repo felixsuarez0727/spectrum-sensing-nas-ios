@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Removed invalid border-border utility */
+  
+  body {
+    @apply bg-light text-dark font-inter;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  .dark body {
+    @apply bg-dark text-light;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/90 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary hover:bg-secondary/90 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700 p-6;
+  }
+  
+  .chart-container {
+    @apply bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700 p-4;
+  }
+  
+  .signal-line {
+    @apply stroke-2 fill-none;
+  }
+  
+  .signal-i {
+    @apply stroke-primary;
+  }
+  
+  .signal-q {
+    @apply stroke-secondary;
+  }
+  
+  .channel-occupied {
+    @apply fill-accent/20 stroke-accent stroke-2;
+  }
+  
+  .channel-free {
+    @apply fill-gray-200 dark:fill-gray-700 stroke-gray-400 dark:stroke-gray-500 stroke-2;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+  
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+  
+  .animation-delay-600 {
+    animation-delay: 600ms;
+  }
+}

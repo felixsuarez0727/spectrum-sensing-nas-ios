@@ -1,0 +1,94 @@
+{
+  "search_summary": {
+    "total_trials": 15,
+    "completed_trials": 3,
+    "best_score": 0.7830498333333333,
+    "best_params": {
+      "num_conv_layers": 2,
+      "num_dense_layers": 1,
+      "conv_filters_0": 32,
+      "conv_kernel_0": 7,
+      "conv_activation_0": "relu",
+      "use_bn_0": true,
+      "conv_dropout_0": 0.4,
+      "conv_filters_1": 32,
+      "conv_kernel_1": 9,
+      "conv_activation_1": "swish",
+      "use_bn_1": false,
+      "conv_dropout_1": 0.3,
+      "pool_type_1": "max",
+      "global_pool": "adaptive",
+      "dense_units_0": 96,
+      "dense_activation_0": "swish",
+      "dense_dropout_0": 0.5
+    },
+    "best_metrics": {
+      "exact_match_accuracy": 0.9862083333333334,
+      "average_f1_score": 0.9960598019200946,
+      "average_auc": 0.9993094248709817,
+      "num_parameters": 13412,
+      "model_size_mb": 0.0511627197265625,
+      "inference_time_ms": 14.558088779449463
+    }
+  },
+  "performance_distribution": {
+    "accuracies": [
+      0.9862083333333334,
+      0.9571458333333334,
+      0.734625
+    ],
+    "parameters": [
+      13412,
+      10916,
+      10916
+    ],
+    "avg_accuracy": 0.8926597222222222,
+    "avg_parameters": 11748.0
+  },
+  "baseline_comparison": {
+    "nas_results": {
+      "exact_match_accuracy": 0.9862083333333334,
+      "average_f1_score": 0.9960598019200946,
+      "average_auc": 0.9993094248709817,
+      "num_parameters": 13412,
+      "model_size_mb": 0.0511627197265625,
+      "inference_time_ms": 14.558088779449463
+    },
+    "baseline_cnn": {
+      "exact_match_accuracy": 0.966,
+      "average_f1_score": 0.985,
+      "average_auc": 0.9997,
+      "num_parameters": 184000,
+      "model_size_mb": 0.7
+    },
+    "improvements": {
+      "accuracy_improvement": 0.020208333333333384,
+      "parameter_reduction": 170588,
+      "size_reduction_mb": 0.6488372802734375,
+      "parameter_reduction_percent": 92.7108695652174,
+      "size_reduction_percent": 92.6910400390625
+    }
+  },
+  "search_config": {
+    "constraints": {
+      "max_parameters": 25000,
+      "max_layers": 15,
+      "min_layers": 3,
+      "target_accuracy": 0.98,
+      "target_latency": 0.5,
+      "max_model_size_mb": 0.5
+    },
+    "optimization_weights": {
+      "accuracy_weight": 0.7,
+      "efficiency_weight": 0.2,
+      "latency_weight": 0.1
+    },
+    "nas_params": {
+      "n_trials": 100,
+      "n_jobs": 1,
+      "timeout": 3600,
+      "pruning": true,
+      "pruning_percentile": 10
+    }
+  }
+}

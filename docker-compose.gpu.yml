@@ -1,0 +1,16 @@
+services:
+  nas:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        BASE_IMAGE: tensorflow/tensorflow:2.16.1-gpu
+    image: spectrum-sensing-nas:gpu
+    environment:
+      - NAS_MODE=${NAS_MODE:-test}
+      - MPLBACKEND=Agg
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: ["gpu"]

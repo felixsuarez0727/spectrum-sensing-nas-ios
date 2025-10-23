@@ -1,0 +1,29 @@
+services:
+  nas:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: spectrum-sensing-nas:cpu
+    container_name: spectrum-sensing-nas
+    environment:
+      # Choose: test | search | evaluate | pipeline | convert
+      - NAS_MODE=${NAS_MODE:-test}
+      # For matplotlib headless
+      - MPLBACKEND=Agg
+      # Optional: enable TensorBoard writing inside logs/
+      - TF_CPP_MIN_LOG_LEVEL=2
+    volumes:
+      # Bind mount the project for live edits and to persist results/models/logs
+      - ./:/app
+      # Ensure a local data directory is mounted (place HDF5 files under ./data/full_processed)
+      - ./data:/app/data
+    # Default uses the image entrypoint; override command to pass args if needed
+    # command: ["python", "run_nas.py", "test"]
+    tty: true
+    stdin_open: true
+    # Optional: limit resources for predictability
+    deploy:
+      resources:
+        limits:
+          cpus: "4.0"
+          memory: 8g

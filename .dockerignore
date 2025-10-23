@@ -1,0 +1,40 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+.env/
+
+# Git
+.git/
+.gitignore
+
+# Node artifacts (frontend subproject)
+node_modules/
+**/node_modules/
+.npm/
+
+# Build and logs
+build/
+dist/
+logs/
+logs/**
+
+# Large artifacts (kept as bind mounts at runtime)
+models/
+results/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset (bind mount at runtime)
+data/

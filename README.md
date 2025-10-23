@@ -6,14 +6,38 @@ A complete Neural Architecture Search implementation for Spectrum Sensing using 
 
 ---
 
+## Table of Contents
+
+- [Run with Docker (optional)](#-run-with-docker-optional)
+- [Project Overview](#-📊-project-overview)
+- [Architecture Search Space](#️-architecture-search-space)
+- [Optimization Strategy](#-optimization-strategy)
+- [Quick Start](#-quick-start)
+- [Project Structure](#-project-structure)
+- [Configuration](#-configuration)
+- [Final Results](#-final-results)
+- [Discovered Architecture](#-discovered-architecture)
+- [Evaluation Metrics](#-evaluation-metrics)
+- [Usage Examples](#-usage-examples)
+- [Advanced Configuration](#-advanced-configuration)
+- [Monitoring and Debugging](#-monitoring-and-debugging)
+- [Troubleshooting](#-troubleshooting)
+- [Performance Optimization](#-performance-optimization)
+- [References and Resources](#-references-and-resources)
+- [Contributing](#-contributing)
+- [License](#-license)
+- [Acknowledgments](#-acknowledgments)
+- [Project Completion Summary](#-project-completion-summary)
+
 ## � Run with Docker (optional)
 
-Prefer containers? This repo includes a ready-to-use Docker setup for reproducible runs on Windows/macOS/Linux (CPU or GPU). See `DOCKER.md` for full instructions. Quick start on Windows PowerShell:
+Prefer containers? This repo includes a ready-to-use Docker setup for reproducible runs on Windows/macOS/Linux (CPU or GPU). See `DOCKER.md` for full instructions. Quick start on WSL2/Linux/macOS (bash):
 
-```powershell
+```bash
 # From the project root
 docker compose build
-$env:NAS_MODE="test"; docker compose up --remove-orphans
+export NAS_MODE="test"
+docker compose up --remove-orphans
 ```
 
 Place your dataset HDF5 files under `./data/full_processed` on the host; outputs will appear in `./models`, `./results`, and `./logs`.

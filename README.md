@@ -8,7 +8,6 @@ A complete Neural Architecture Search implementation for Spectrum Sensing using 
 
 ## Table of Contents
 
-- [Run with Docker (optional)](#-run-with-docker-optional)
 - [Project Overview](#-📊-project-overview)
 - [Architecture Search Space](#️-architecture-search-space)
 - [Optimization Strategy](#-optimization-strategy)
@@ -29,20 +28,7 @@ A complete Neural Architecture Search implementation for Spectrum Sensing using 
 - [Acknowledgments](#-acknowledgments)
 - [Project Completion Summary](#-project-completion-summary)
 
-## � Run with Docker (optional)
-
-Prefer containers? This repo includes a ready-to-use Docker setup for reproducible runs on Windows/macOS/Linux (CPU or GPU). See `DOCKER.md` for full instructions. Quick start on WSL2/Linux/macOS (bash):
-
-```bash
-# From the project root
-docker compose build
-export NAS_MODE="test"
-docker compose up --remove-orphans
-```
-
-Place your dataset HDF5 files under `./data/full_processed` on the host; outputs will appear in `./models`, `./results`, and `./logs`.
-
-## �📊 Project Overview
+## 📊 Project Overview
 
 ### 🎯 Achievements
 NAS successfully discovered an ultra-efficient architecture achieving:
@@ -145,6 +131,19 @@ python convert_nas_to_tflite.py
 ```
 
 ---
+
+### Optional: Run with Docker
+
+Prefer containers? This repo includes a ready-to-use Docker setup for reproducible runs on Windows/macOS/Linux (CPU or GPU). See `DOCKER.md` for full instructions. Quick start on WSL2/Linux/macOS (bash):
+
+```bash
+# From the project root
+docker compose build
+export NAS_MODE="test"
+docker compose up --remove-orphans
+```
+
+Place your dataset HDF5 files under `./data/full_processed` on the host; outputs will appear in `./models`, `./results`, and `./logs`.
 
 ## 📁 Project Structure
 
